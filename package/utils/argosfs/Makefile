@@ -35,7 +35,7 @@ define Package/argosfs
   SUBMENU:=Filesystem
   TITLE:=ArgosFS root filesystem daemon and tools
   URL:=https://github.com/fwerkor/argosfs
-  DEPENDS:=$(RUST_ARCH_DEPENDS) +libfuse3 +fuse3-utils +kmod-fuse +libpthread
+  DEPENDS:=$(RUST_ARCH_DEPENDS) +libfuse3 +fuse3-utils +kmod-fuse +libpthread +smartmontools
 endef
 
 define Package/argosfs/description
